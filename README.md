@@ -4,7 +4,7 @@ It uses a layered monitoring system with three Python scripts: agent_monitor_bac
 ___________________________________________________________________
 
 
-### Flow chart
+### Work Flow
 ![flow_diagram](https://github.com/user-attachments/assets/d7101d54-9ade-4414-90ba-b9a3507954db)
 
 ### Dashboard
