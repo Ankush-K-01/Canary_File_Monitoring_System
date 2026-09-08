@@ -7,7 +7,7 @@ ___________________________________________________________________
 ### Flow chart
 ![flow_diagram](https://github.com/user-attachments/assets/d7101d54-9ade-4414-90ba-b9a3507954db)
 
-### Sample Dashboard
+### Dashboard
 <img width="1898" height="761" alt="Screenshot 2025-08-31 214420" src="https://github.com/user-attachments/assets/cfaecf47-c318-4f0c-a0c5-3ce74bb7edda" />
 
 
