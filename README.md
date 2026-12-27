@@ -3,6 +3,9 @@ This project is a security tool designed to detect insider threats and unauthori
 It uses a layered monitoring system with three Python scripts: agent_monitor_backup.py, agent_monitor.py, and canary_file_monitoring.py. The system creates and tracks decoy files (file1.txt, file2.zip, file3.csv) embedded with trap links to lure potential intruders. It monitors these files for access, modification, deletion/movement and sends email alerts when suspicious activities, such as file openings or link clicks, are detected. Additionally, it ensures the integrity of the monitoring scripts themselves by alerting if they are deleted, with all activities logged and displayed on a web dashboard for real-time monitoring.
 ___________________________________________________________________
 
+<img width="2496" height="1662" alt="Gemini_Generated_Image_70d0184f85041388" src="https://github.com/user-attachments/assets/be4387b4-8211-403b-9c2f-16bca21deb30" />
+
+___________________________________________________________________
 
 ### Work Flow
 ![flow_diagram](https://github.com/user-attachments/assets/d7101d54-9ade-4414-90ba-b9a3507954db)
